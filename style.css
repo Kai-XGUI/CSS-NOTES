@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding:0 ;
+}
+
+.red{
+    background: red;
+    color: white;
+    height: 233px;
+}
+
+.blue{
+    background-color: hsl(0,20%,10%);
+    color: aqua;
+}
